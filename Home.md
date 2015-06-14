@@ -1,5 +1,7 @@
-SUMO BOT
+# SUMO BOT
+
 https://github.com/makenai/sumobot-jr
+
 Precut wood, ready to be assembled
 sand the parts to be easier to put together (future versions may have the holes cut bigger so it may not need to be sanded)
 assembled sumo bot and put arduino uno on
@@ -10,7 +12,7 @@ we switched to writing programs using the arduino ide, this let us use the sumo 
 this is the code to start controlling the bots
 when you are not connected to the usb you are using the battery in the sumo bot
 
-
+```
 /*
  * Sumobot Jr for ATX Script Kids
  */
@@ -61,6 +63,7 @@ when you are not connected to the usb you are using the battery in the sumo bot
    return;
  }
 
+```
 
 
 
